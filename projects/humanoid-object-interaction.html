@@ -33,13 +33,39 @@
 
     <h2 id="overview">Overview</h2>
     <p>My master's thesis, in the Articulated Robotics Group at the Oxford Robotics Institute, is on contact-planner-based object interaction for the Unitree G1 humanoid. It combines human motion retargeting, whole-body motion tracking and learned contact planning, with the aim of deploying on the real robot.</p>
-    <p class="status"><strong>Status:</strong> in progress. I'm currently reproducing OmniContact in simulation.</p>
+    <p class="status"><strong>Status:</strong> in progress. I'm currently working on objects of new shapes in simulation.</p>
 
     <h2 id="progress">Progress</h2>
+    <p>All results so far are in MuJoCo simulation. In every clip the G1 has to move an object to the green goal region. The clips show both successful and failed episodes.</p>
+
+    <h3>Measuring more than reaching the goal</h3>
+    <p>A success measure that only checks whether the object ends near the goal hides a lot. I evaluate with stricter metrics:</p>
+    <ul>
+      <li>whether the object ends upright, not knocked over;</li>
+      <li>whether the robot stays on its feet;</li>
+      <li>how long the task takes;</li>
+      <li>how closely the hands land on the planned contact points.</li>
+    </ul>
+    <p>These metrics separate failures of planning from failures of control, which a single success rate cannot do.</p>
+
+    <h3>Learning from human demonstrations</h3>
     <figure>
-      <video src="../assets/video/thesis/omnicontact_reproduction.mp4" poster="../assets/img/posters/thesis/omnicontact_reproduction.jpg" controls muted loop playsinline preload="none" aria-label="Unitree G1 humanoid pushing a box towards a green goal region in simulation"></video>
-      <figcaption>My reproduction of OmniContact so far: the G1 moves a box to the green goal region. The clip includes both successful and failed episodes.</figcaption>
+      <video src="../assets/video/thesis/human_demo.mp4" poster="../assets/img/posters/thesis/human_demo.jpg" controls muted loop playsinline preload="none" aria-label="Human motion capture of pushing a box, replayed on the G1"></video>
+      <figcaption>A human demonstration of pushing a box, replayed on the G1</figcaption>
     </figure>
+
+    <h3>New objects</h3>
+    <p>Next, I tested the system on objects it never saw in training: first simple shapes, then everyday objects.</p>
+    <div class="gallery">
+      <figure>
+        <video src="../assets/video/thesis/new_shapes.mp4" poster="../assets/img/posters/thesis/new_shapes.jpg" controls muted loop playsinline preload="none" aria-label="G1 pushing boxes of new sizes, tetrahedra and a cylinder"></video>
+        <figcaption>Unseen shapes: boxes of new sizes, tetrahedra and a cylinder</figcaption>
+      </figure>
+      <figure>
+        <video src="../assets/video/thesis/complex_objects.mp4" poster="../assets/img/posters/thesis/complex_objects.jpg" controls muted loop playsinline preload="none" aria-label="G1 pushing a stool, a chair and a light stand"></video>
+        <figcaption>Everyday objects: a stool, a chair and a light stand</figcaption>
+      </figure>
+    </div>
 
     <a class="back" href="../projects.html">&larr; All projects</a>
   </main>

@@ -68,16 +68,10 @@
         <figcaption>MPC metrics for a 90&deg; corridor turn</figcaption>
       </figure>
     </div>
-    <div class="gallery">
-      <figure>
-        <img class="diagram" src="../assets/img/projects/pads/bo-dashboard.jpg" alt="Dashboard of Bayesian optimisation trials for the MPC weights" loading="lazy">
-        <figcaption>Bayesian optimisation of the MPC weights</figcaption>
-      </figure>
-      <figure>
-        <img class="diagram" src="../assets/img/projects/pads/bo-convergence.jpg" alt="Convergence plot of the Bayesian optimisation" loading="lazy">
-        <figcaption>Convergence; the best cost was found within 20 trials</figcaption>
-      </figure>
-    </div>
+    <figure>
+      <img class="diagram" src="../assets/img/projects/pads/bo-dashboard.jpg" alt="Dashboard of Bayesian optimisation trials for the MPC weights" loading="lazy">
+      <figcaption>Bayesian optimisation of the MPC weights</figcaption>
+    </figure>
 
     <h2 id="estimation">Depth and state estimation</h2>
     <p>The Hummingbird is too small for a useful stereo baseline, so I proposed monocular homography to estimate the suspect's range. I modelled the sensor noise and tuned a Kalman filter, which brings drone and target position errors within the 0.5 m and 1 m bounds and sets the minimum sensor accuracy for the hardware and vision teams.</p>
