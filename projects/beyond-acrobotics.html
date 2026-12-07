@@ -34,7 +34,6 @@
     <h2 id="overview">Overview</h2>
     <p>This is my research internship in the Articulated Robotics Group at the Oxford Robotics Institute, supervised by Ioannis Havoutis. It extends <a href="https://arxiv.org/abs/2509.02727">Acrobotics</a>, which trains one generalist parkour policy with minimal compute, and Benjy McCartney's 2025-26 project, which added sparse terrain and ran a policy on a real ANYmal.</p>
     <p>I'm asking two questions: does the same pipeline transfer to very different robots, and can it handle the imperfect height maps that real depth cameras produce?</p>
-    <p class="status"><strong>Status:</strong> G1 deployment on the real robot is in progress, and the ANYmal D policy has been successfully deployed. Unless marked as real, the results below are from simulation.</p>
 
     <div class="cards">
       <a class="card" href="#g1">
@@ -62,7 +61,6 @@
 
     <h2 id="g1">Unitree G1</h2>
     <p>The G1 humanoid swaps four legs for two. The policy controls its 12 leg joints and averages 95.1 % finishes across 6 terrains on clean maps. Its weakest terrain is flat ground, at 73.8 %.</p>
-    <p class="status"><strong>Status:</strong> deployment on the real robot is in progress, with first tests on flat ground, a step, stairs and stepping stones.</p>
     <h3>Real robot</h3>
     <div class="gallery">
       <figure>
@@ -106,7 +104,6 @@
       <img class="diagram" src="../assets/img/projects/beyond-acrobotics/finetune-finish-rate.png" alt="Bar chart of ANYmal D finish rates on grid stones before and after fine-tuning: 98.6 and 97.2 percent on a clean map, 3.7 and 83.6 percent with the error model, and 0 of 3 and 20 of 35 in Gazebo with the camera map" loading="lazy">
       <figcaption>Finish rate on grid stones before and after fine-tuning, at difficulty 0.7</figcaption>
     </figure>
-    <p class="status"><strong>Status:</strong> successfully deployed on the real ANYmal D.</p>
     <div class="gallery gallery-3">
       <figure>
         <video src="../assets/video/anymal/mapnoise_grid_stones_d0.7.mp4" poster="../assets/img/posters/anymal/mapnoise_grid_stones_d0.7.jpg" controls muted loop playsinline preload="none" aria-label="Fine-tuned ANYmal D policy on grid stones in Isaac Sim"></video>
@@ -125,7 +122,6 @@
 
     <h2 id="go2w">Unitree Go2-W</h2>
     <p>I moved the same pipeline onto a much smaller quadruped with wheels for feet. The policy controls both the legs and the wheels, and averages 91.1 % finishes across 15 terrains on clean maps, with mixed columns again unsolved.</p>
-    <p class="status"><strong>Status:</strong> simulation only so far.</p>
     <div class="gallery gallery-3">
       <figure>
         <video src="../assets/video/go2w/go2w_stairs_up_down_d0.7.mp4" poster="../assets/img/posters/go2w/go2w_stairs_up_down_d0.7.jpg" controls muted loop playsinline preload="none" aria-label="Go2-W on stairs going up and down"></video>
